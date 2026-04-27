@@ -1,0 +1,10 @@
+django
+djangorestframework
+psycopg2-binary
+redis
+google-generativeai
+streamlit
+numpy
+python-dotenv
+mysqlclient
+PyMySQL

@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Return Policy",
+    "content": "Our return policy allows customers to return products within 30 days of purchase. Items must be in original condition with tags attached. Return shipping is free for all orders over $50. Refunds are processed within 5-7 business days after we receive the returned item."
+  },
+  {
+    "title": "Shipping Information",
+    "content": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days. International shipping takes 7-14 business days. Tracking numbers are provided via email once your order ships. Free shipping on orders over $50."
+  },
+  {
+    "title": "Payment Methods",
+    "content": "We accept all major credit cards including Visa, Mastercard, American Express, and Discover. We also accept PayPal, Apple Pay, Google Pay, and Afterpay for installment payments. All payments are processed securely through our encrypted payment gateway."
+  },
+  {
+    "title": "Customer Support Hours",
+    "content": "Our customer support team is available Monday through Friday from 9 AM to 8 PM EST, and Saturday from 10 AM to 4 PM EST. You can reach us via phone at 1-800-555-0123, email at support@example.com, or through our 24/7 live chat on our website."
+  },
+  {
+    "title": "Product Warranty",
+    "content": "All products come with a 1-year limited warranty covering manufacturing defects. The warranty does not cover damage from misuse, accidents, or normal wear and tear. To file a warranty claim, contact our support team with your order number and photos of the issue."
+  },
+  {
+    "title": "Account Creation Benefits",
+    "content": "Creating an account gives you access to exclusive benefits including order tracking, faster checkout, wishlist creation, and birthday discounts. You'll also receive early access to sales and special promotions. Account creation is free and takes less than 2 minutes."
+  },
+  {
+    "title": "Discount and Promo Codes",
+    "content": "Promo codes can be applied during checkout. We offer first-time customer discounts, seasonal sales, and loyalty rewards. Sign up for our newsletter to receive exclusive promo codes. Some restrictions may apply to certain products or categories."
+  },
+  {
+    "title": "Order Cancellation Policy",
+    "content": "Orders can be cancelled within 1 hour of placement for a full refund. After 1 hour, orders enter processing and cannot be cancelled. Once shipped, you'll need to initiate a return. Contact support immediately if you need to cancel an order."
+  },
+  {
+    "title": "Gift Cards",
+    "content": "Digital gift cards are available in amounts from $10 to $500. They never expire and can be used on any product. Gift cards are delivered via email within 1 hour of purchase. Physical gift cards are also available with free shipping."
+  },
+  {
+    "title": "Price Match Guarantee",
+    "content": "We offer price matching on identical products from major competitors. Submit a price match request within 14 days of purchase with proof of the lower price. We'll refund the difference to your original payment method. Exclusions apply to clearance and limited-time offers."
+  },
+  {
+    "title": "International Orders",
+    "content": "We ship to over 100 countries worldwide. International shipping costs vary by destination. Customers are responsible for any customs duties or taxes. Delivery times range from 7-21 business days depending on location. Currency conversion is handled automatically at checkout."
+  },
+  {
+    "title": "Privacy Policy",
+    "content": "We respect your privacy and protect your personal information. We never sell your data to third parties. Your payment information is encrypted using industry-standard SSL technology. You can request data deletion at any time by contacting our privacy team."
+  },
+  {
+    "title": "Loyalty Program",
+    "content": "Our loyalty program rewards frequent shoppers with points for every purchase. Earn 1 point per $1 spent. 100 points = $5 off. Members get free express shipping on orders over $100, birthday gifts, and exclusive sales. Join for free in your account settings."
+  },
+  {
+    "title": "Size Guide",
+    "content": "Our size guide helps you find the perfect fit. Measure your chest, waist, and hips. Refer to our online size chart for specific measurements. Each product page includes size-specific measurements. Contact support for personalized size recommendations."
+  },
+  {
+    "title": "Sustainability Commitment",
+    "content": "We're committed to sustainable practices including eco-friendly packaging, carbon-neutral shipping, and ethical sourcing. 5% of profits go to environmental causes. Our packaging is 100% recyclable. We partner with verified sustainable suppliers."
+  },
+  {
+    "title": "Bulk Orders",
+    "content": "Bulk orders of 50+ items qualify for volume discounts up to 25% off. Contact our B2B team for custom pricing and dedicated support. Lead times for bulk orders range from 2-4 weeks depending on customization needs. Minimum order quantities apply."
+  },
+  {
+    "title": "Product Care Instructions",
+    "content": "Follow these care instructions to extend product life: machine wash cold with like colors, tumble dry low, do not bleach, iron on low if needed. Check individual product tags for specific instructions. Improper care may void warranty."
+  },
+  {
+    "title": "Subscription Service",
+    "content": "Subscribe to receive automatic deliveries of your favorite products every 30, 60, or 90 days. Subscribers save 15% on each order. Skip, pause, or cancel anytime. Free shipping on all subscription orders. Modify your subscription in account settings."
+  },
+  {
+    "title": "Referral Program",
+    "content": "Refer friends and earn $20 for each successful referral. Your friend gets $10 off their first purchase of $50+. Share your unique referral link via email or social media. Unlimited referrals with no expiration. Credits never expire and can be combined with other offers."
+  },
+  {
+    "title": "Seasonal Sales",
+    "content": "Major sales events include Black Friday (30-50% off), Cyber Monday (25-40% off), End of Season (20-30% off), and Holiday (15-25% off). Sign up for email alerts to be notified of upcoming sales. Flash sales announced via our mobile app."
+  },
+  {
+    "title": "Order Status Updates",
+    "content": "Track your order status in real-time: Confirmed, Processing, Shipped, Out for Delivery, Delivered. You'll receive SMS and email updates at each stage. Use your order number and email to track via our website. Download our app for push notifications."
+  },
+  {
+    "title": "Payment Security",
+    "content": "We use bank-level 256-bit SSL encryption for all transactions. PCI DSS compliant payment processing. Never store full credit card details on our servers. Two-factor authentication available for account security. Zero liability for unauthorized charges."
+  },
+  {
+    "title": "Corporate Accounts",
+    "content": "Corporate accounts get net-30 payment terms, dedicated account manager, custom pricing, and bulk ordering tools. Minimum annual spend of $5,000 required. Submit a business application online. Integration with procurement systems available."
+  }
+]
